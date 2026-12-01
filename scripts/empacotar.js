@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * Gera dist/br-gov-ux-ext-<versão>.zip com só os arquivos da extensão,
+ * Gera dist/portais-mais-facil-<versão>.zip com só os arquivos da extensão,
  * pronto para enviar à Chrome Web Store / Edge Add-ons / Firefox Add-ons.
  * Sem dependências: escreve o ZIP com o zlib do próprio Node.
  */
@@ -92,6 +92,6 @@ fim.writeUInt32LE(tamanhoCentral, 12);
 fim.writeUInt32LE(deslocamento, 16);
 
 fs.mkdirSync(path.join(RAIZ, 'dist'), { recursive: true });
-const destino = path.join(RAIZ, 'dist', `br-gov-ux-ext-${manifesto.version}.zip`);
+const destino = path.join(RAIZ, 'dist', `portais-mais-facil-${manifesto.version}.zip`);
 fs.writeFileSync(destino, Buffer.concat([...locais, ...central, fim]));
 console.log(`${arquivos.length} arquivos → ${path.relative(RAIZ, destino)}`);
