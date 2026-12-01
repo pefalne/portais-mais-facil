@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Mais Fácil para Portais Públicos</title>
+  <link rel="stylesheet" href="src/paginas.css">
+</head>
+<body class="popup">
+  <header class="topo">
+    <img src="icones/icone.svg" alt="">
+    <div>
+      <h1>Mais Fácil para Portais Públicos</h1>
+      <p>Projeto independente, sem vínculo com o governo.</p>
+    </div>
+  </header>
+
+  <ul class="modulos">
+    <li>
+      <label for="mascaras"><strong>CPF, CNPJ e CEP</strong><span>Máscara e aviso de dígito errado</span></label>
+      <input type="checkbox" class="interruptor" role="switch" id="mascaras" data-chave="mascaras">
+    </li>
+    <li>
+      <label for="sessao"><strong>Aviso de sessão</strong><span id="desc-sessao">Lembrete após 15 min parado</span></label>
+      <input type="checkbox" class="interruptor" role="switch" id="sessao" data-chave="sessao">
+    </li>
+    <li>
+      <label for="leitura"><strong>Leitura confortável</strong><span>Botão Aa: texto maior e contraste</span></label>
+      <input type="checkbox" class="interruptor" role="switch" id="leitura" data-chave="leitura">
+    </li>
+  </ul>
+
+  <button type="button" class="botao" id="abrir-opcoes">Mais opções</button>
+  <p class="privacidade">Nada sai do seu computador. Sem coleta de dados.</p>
+
+  <script src="src/config.js"></script>
+  <script src="src/popup.js"></script>
+</body>
+</html>

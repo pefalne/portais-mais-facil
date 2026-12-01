@@ -1,0 +1,33 @@
+{
+  "name": "portais-mais-facil",
+  "version": "0.1.0",
+  "description": "Mais Fácil para Portais Públicos: extensão de navegador (Manifest V3) com máscara e validação de CPF, CNPJ (inclusive alfanumérico) e CEP, aviso de sessão expirando e leitura confortável em portais públicos brasileiros. Sem coleta de dados.",
+  "private": true,
+  "license": "MIT",
+  "author": "Pedro Francisco Alves Neto",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pefalne/portais-mais-facil.git"
+  },
+  "keywords": [
+    "extensao",
+    "chrome-extension",
+    "manifest-v3",
+    "gov.br",
+    "cpf",
+    "cnpj",
+    "cnpj-alfanumerico",
+    "cep",
+    "acessibilidade"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "zip": "node scripts/empacotar.js",
+    "icones": "sh scripts/gerar-icones.sh",
+    "demo": "node scripts/servidor-demo.js",
+    "teste:navegador": "node scripts/teste-navegador.js"
+  }
+}
