@@ -1,5 +1,7 @@
 # Mais Fácil para Portais Públicos
 
+[![CI](https://img.shields.io/github/actions/workflow/status/pefalne/portais-mais-facil/ci.yml?branch=main&label=CI)](https://github.com/pefalne/portais-mais-facil/actions/workflows/ci.yml) [![CodeQL](https://img.shields.io/github/actions/workflow/status/pefalne/portais-mais-facil/codeql.yml?branch=main&label=CodeQL)](https://github.com/pefalne/portais-mais-facil/actions/workflows/codeql.yml)
+
 Extensão de navegador (Manifest V3, para Chrome e Edge) que deixa os portais públicos brasileiros um pouco mais fáceis de usar: formata e confere CPF, CNPJ e CEP enquanto você digita, avisa quando a página ficou parada tempo demais e oferece um botão de leitura confortável.
 
 > **Projeto independente, sem vínculo com o Governo Federal.** Não é um produto oficial do gov.br nem de nenhum órgão público. O nome "gov.br" aparece só para indicar onde a extensão funciona.
