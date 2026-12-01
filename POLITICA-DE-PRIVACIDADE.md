@@ -2,7 +2,7 @@
 
 Última atualização: 1º de dezembro de 2026.
 
-A extensão **Mais Fácil para Portais Públicos** (`br-gov-ux-ext`) é um projeto independente, de código aberto, **sem vínculo com o Governo Federal** nem com qualquer órgão público.
+A extensão **Mais Fácil para Portais Públicos** (`portais-mais-facil`) é um projeto independente, de código aberto, **sem vínculo com o Governo Federal** nem com qualquer órgão público.
 
 ## Resumo
 
@@ -41,6 +41,6 @@ A lista de "outros sites" que você libera fica registrada nas permissões do na
 
 ## Contato
 
-Dúvidas ou problemas: abra uma *issue* em https://github.com/pefalne/br-gov-ux-ext.
+Dúvidas ou problemas: abra uma *issue* em https://github.com/pefalne/portais-mais-facil.
 
 Se esta política mudar, a nova versão será publicada neste mesmo arquivo, com a data atualizada.
