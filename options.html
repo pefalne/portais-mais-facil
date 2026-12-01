@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opções — Mais Fácil para Portais Públicos</title>
+  <link rel="stylesheet" href="src/paginas.css">
+</head>
+<body>
+  <main class="opcoes">
+    <header class="topo">
+      <img src="icones/icone.svg" alt="">
+      <div>
+        <h1>Mais Fácil para Portais Públicos</h1>
+        <p>Ajustes que deixam os portais públicos mais fáceis de usar.</p>
+      </div>
+    </header>
+
+    <div class="selo">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      <span>Nada do que você digita sai do seu computador. A extensão não coleta dados e não se comunica com nenhum servidor. As opções abaixo ficam salvas no próprio navegador.</span>
+    </div>
+
+    <section class="cartao" aria-labelledby="t-mascaras">
+      <div class="cabeca-cartao">
+        <div>
+          <h2 id="t-mascaras">Máscara e validação de CPF, CNPJ e CEP</h2>
+          <p>Coloca pontos e traços enquanto você digita e avisa, sem bloquear nada, quando o dígito verificador não confere. Aceita o CNPJ com letras (2026).</p>
+        </div>
+        <input type="checkbox" class="interruptor" role="switch" id="mascaras" data-chave="mascaras" aria-labelledby="t-mascaras">
+      </div>
+      <div class="subopcoes" data-depende="mascaras">
+        <label class="check"><input type="checkbox" id="mascarasFormatar" data-chave="mascarasFormatar"> Formatar enquanto digito (desmarque para só receber o aviso)</label>
+      </div>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-sessao">
+      <div class="cabeca-cartao">
+        <div>
+          <h2 id="t-sessao">Aviso de sessão expirando</h2>
+          <p>Nos sites gov.br, mostra um lembrete quando a página fica parada, para você salvar o que está preenchendo. Não clica em nada e não mantém a sessão aberta sozinha.</p>
+        </div>
+        <input type="checkbox" class="interruptor" role="switch" id="sessao" data-chave="sessao" aria-labelledby="t-sessao">
+      </div>
+      <div class="subopcoes" data-depende="sessao">
+        <div class="campo-linha">
+          <label for="sessaoMinutos">Avisar depois de</label>
+          <input type="number" id="sessaoMinutos" data-chave="sessaoMinutos" min="1" max="120" step="1" inputmode="numeric">
+          <span>minutos sem mexer na página</span>
+        </div>
+        <label class="check"><input type="checkbox" id="sessaoSoComFormulario" data-chave="sessaoSoComFormulario"> Só avisar em páginas que têm formulário</label>
+      </div>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-leitura">
+      <div class="cabeca-cartao">
+        <div>
+          <h2 id="t-leitura">Leitura confortável</h2>
+          <p>Botão flutuante <strong>Aa</strong> no canto da página para aumentar o texto, ligar alto contraste e dar mais espaço entre as linhas. Respeita a opção "reduzir movimento" do sistema.</p>
+        </div>
+        <input type="checkbox" class="interruptor" role="switch" id="leitura" data-chave="leitura" aria-labelledby="t-leitura">
+      </div>
+    </section>
+
+    <section class="cartao" aria-labelledby="t-sites">
+      <h2 id="t-sites">Usar em outros sites</h2>
+      <p class="ajuda">Por padrão a extensão só funciona em endereços terminados em <strong>gov.br</strong>. Se quiser usar em outro site (prefeitura com domínio próprio, banco, <em>localhost</em> para testes), adicione aqui. O navegador vai pedir sua permissão. O aviso de sessão continua só no gov.br.</p>
+      <form id="form-site" class="campo-linha form-site" novalidate>
+        <label for="novo-site" class="sr-only">Endereço do site</label>
+        <input type="text" id="novo-site" placeholder="exemplo: recife.pe.leg.br ou localhost" autocomplete="off" spellcheck="false">
+        <button type="submit" class="botao">Adicionar</button>
+      </form>
+      <p class="status" id="status-sites" role="status" aria-live="polite"></p>
+      <ul class="lista-sites" id="lista-sites"></ul>
+    </section>
+
+    <footer class="rodape">
+      <p><strong>Projeto independente, sem vínculo com o Governo Federal.</strong> "gov.br" é usado só para dizer onde a extensão funciona.</p>
+      <p>Código aberto (licença MIT): <a href="https://github.com/pefalne/br-gov-ux-ext" target="_blank" rel="noopener">github.com/pefalne/br-gov-ux-ext</a></p>
+      <p id="salvo" role="status" aria-live="polite"></p>
+    </footer>
+  </main>
+  <script src="src/config.js"></script>
+  <script src="src/sites.js"></script>
+  <script src="src/options.js"></script>
+</body>
+</html>

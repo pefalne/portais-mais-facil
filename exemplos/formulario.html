@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulário de teste — Mais Fácil para Portais Públicos</title>
+  <style>
+    :root { --fundo: #f4f6f8; --cartao: #fff; --texto: #1d2733; --suave: #5b6b7c; --borda: #cfd8e2; --marca: #2a5d8f; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fundo: #11161c; --cartao: #1a222b; --texto: #e6edf3; --suave: #9fb0c0; --borda: #2e3b48; --marca: #7fb0e0; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 640px; margin: 0 auto; padding: 32px 16px 120px; }
+    h1 { font-size: 24px; margin: 0 0 4px; }
+    .nota { color: var(--suave); margin: 0 0 24px; font-size: 14px; }
+    form { background: var(--cartao); border: 1px solid var(--borda); border-radius: 12px; padding: 24px; display: grid; gap: 18px; }
+    label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 15px; }
+    small { display: block; color: var(--suave); font-weight: 400; font-size: 13px; margin-top: 4px; }
+    input { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--borda); border-radius: 8px; background: var(--fundo); color: var(--texto); }
+    input:focus-visible { outline: 3px solid var(--marca); outline-offset: 1px; }
+    button { font: 600 15px/1 inherit; font-family: inherit; padding: 12px 18px; border: 0; border-radius: 8px; background: var(--marca); color: #fff; cursor: pointer; justify-self: start; }
+    #resultado { margin-top: 16px; color: var(--suave); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Formulário de teste</h1>
+    <p class="nota">Página local para testar a extensão <strong>Mais Fácil para Portais Públicos</strong> sem entrar em nenhum portal. Nada aqui é enviado para lugar nenhum. Use os exemplos: CPF 529.982.247-25, CNPJ 11.222.333/0001-81, CNPJ alfanumérico 12.ABC.345/01DE-35.</p>
+
+    <form id="formulario" action="#" autocomplete="off">
+      <div>
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text">
+      </div>
+      <div>
+        <label for="txtCpf">CPF</label>
+        <input id="txtCpf" name="txtCpf" type="text" inputmode="numeric">
+        <small>Detectado pelo id/name "txtCpf".</small>
+      </div>
+      <div>
+        <label for="documento-empresa">CNPJ da empresa</label>
+        <input id="documento-empresa" name="doc_empresa" type="text">
+        <small>Detectado pelo texto do rótulo. Aceita letras (CNPJ alfanumérico de 2026).</small>
+      </div>
+      <div>
+        <label for="cpfCnpj">CPF ou CNPJ do titular</label>
+        <input id="cpfCnpj" name="cpfCnpj" type="text">
+        <small>Campo misto: vira CNPJ quando passa de 11 caracteres ou tem letra.</small>
+      </div>
+      <div>
+        <label for="campo7">Endereço</label>
+        <input id="campo7" name="campo7" type="text" placeholder="Digite seu CEP">
+        <small>Detectado pelo placeholder.</small>
+      </div>
+      <div>
+        <label for="limitado">CPF (só números, o site limita a 11)</label>
+        <input id="limitado" name="nuCpf" type="text" maxlength="11">
+        <small>Com maxlength menor que o formato, a extensão só valida e não formata.</small>
+      </div>
+      <button type="submit">Enviar (teste)</button>
+    </form>
+    <p id="resultado" role="status" aria-live="polite"></p>
+  </main>
+  <script>
+    // Mostra que o envio nunca é bloqueado pela extensão (e não manda nada para lugar nenhum).
+    document.getElementById('formulario').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('resultado').textContent =
+        'Formulário enviado às ' + new Date().toLocaleTimeString('pt-BR') + ' (teste local: nada saiu do computador).';
+    });
+  </script>
+</body>
+</html>
