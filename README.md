@@ -1,4 +1,4 @@
-# Mais Fácil para Portais Públicos (`br-gov-ux-ext`)
+# Mais Fácil para Portais Públicos
 
 Extensão de navegador (Manifest V3, para Chrome e Edge) que deixa os portais públicos brasileiros um pouco mais fáceis de usar: formata e confere CPF, CNPJ e CEP enquanto você digita, avisa quando a página ficou parada tempo demais e oferece um botão de leitura confortável.
 
@@ -85,7 +85,7 @@ Ele carrega a extensão pelo protocolo de depuração do Chrome, abre o formulá
 Outros comandos:
 
 ```bash
-npm run zip      # gera dist/br-gov-ux-ext-<versão>.zip para enviar às lojas
+npm run zip      # gera dist/portais-mais-facil-<versão>.zip para enviar às lojas
 npm run icones   # regera os PNGs a partir de icones/icone.svg (usa o Chrome headless)
 ```
 
