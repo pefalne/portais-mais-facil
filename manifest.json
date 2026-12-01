@@ -6,7 +6,7 @@
   "description": "Máscaras de CPF, CNPJ e CEP, aviso de sessão e leitura confortável em portais públicos. Sem coleta de dados. Projeto independente.",
   "default_locale": "pt_BR",
   "author": "Pedro Francisco Alves Neto",
-  "homepage_url": "https://github.com/pefalne/br-gov-ux-ext",
+  "homepage_url": "https://github.com/pefalne/portais-mais-facil",
   "icons": {
     "16": "icones/icone-16.png",
     "32": "icones/icone-32.png",
@@ -43,7 +43,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "br-gov-ux-ext@pefalne.github.io",
+      "id": "portais-mais-facil@pefalne.github.io",
       "strict_min_version": "128.0",
       "data_collection_permissions": { "required": ["none"] }
     }
